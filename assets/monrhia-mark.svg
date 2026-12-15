@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+<title id="title">MONRHIA — intertwined crowned MR with crescent moon</title>
+<desc id="desc">A single continuous intertwined M and R monogram, framed by a crescent moon and topped with a crown, in cool indigo, blue and violet.</desc>
+<defs>
+ <linearGradient id="blueViolet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b8cff"/><stop offset=".48" stop-color="#657be9"/><stop offset="1" stop-color="#75c4ff"/></linearGradient>
+ <linearGradient id="moon" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#b3a8ff"/><stop offset="1" stop-color="#68baff"/></linearGradient>
+ <linearGradient id="crown" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b83f4"/><stop offset="1" stop-color="#83c8ff"/></linearGradient>
+</defs>
+<!-- Open crescent: a restrained frame, not a badge -->
+<path d="M116 74C58 119 37 196 65 265c23 57 77 91 136 88-53-23-88-75-88-135 0-55 29-105 75-132-25-18-49-22-72-12Z" fill="none" stroke="url(#moon)" stroke-width="10" stroke-linecap="round"/>
+<!-- Crown -->
+<path d="M164 91l17-28 29 25 25-39 25 39 29-25 17 28-10 26H174Z" fill="none" stroke="url(#crown)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M177 128h116" stroke="url(#crown)" stroke-width="5" stroke-linecap="round"/>
+<circle cx="181" cy="61" r="4" fill="#a99aff"/><circle cx="235" cy="49" r="4" fill="#82bfff"/><circle cx="306" cy="61" r="4" fill="#82bfff"/>
+<!-- One connected M/R monogram: the R shares the M's right stem -->
+<path d="M119 304V157L204 252L285 157V304M285 157H315C347 157 363 176 363 202C363 228 345 246 313 246H285L365 304"
+ fill="none" stroke="url(#blueViolet)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
