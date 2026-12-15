@@ -467,6 +467,63 @@ header{background:rgba(9,7,17,.97)!important}
 .contactSection{background:#100d1b}
 @media(max-width:760px){.links{background:#090711}}
 
+
+/* MONRHIA — richer editorial composition, using the studio's real portfolio pieces */
+.hero{background:linear-gradient(115deg,rgba(35,23,57,.2),transparent 58%)}
+.heroGrid{grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,76px)}
+.heroShowcase{position:relative;min-height:520px;max-width:590px;width:100%;margin:0 auto;isolation:isolate}
+.showcaseTop{position:absolute;top:4px;left:4%;right:3%;display:flex;justify-content:space-between;color:#9285ad;font-size:8px;font-weight:800;letter-spacing:.2em}
+.showcaseFeature{position:absolute;top:45px;left:10%;width:66%;height:370px;overflow:hidden;background:#171126;border:1px solid rgba(190,174,224,.28);box-shadow:0 24px 70px #0008;transform:rotate(-2deg);transition:transform .35s,border-color .35s}
+.showcaseFeature:hover{transform:rotate(0) translateY(-5px);border-color:#927bc9}
+.showcaseFeature img,.showcaseSide img{width:100%;height:100%;object-fit:cover;display:block}
+.showcaseFeature:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(8,6,15,.65))}
+.showcaseTag{position:absolute;z-index:1;bottom:15px;left:16px;color:#f3edf9;font-size:8px;font-weight:800;letter-spacing:.18em}
+.showcaseSide{position:absolute;display:block;overflow:hidden;border:1px solid rgba(190,174,224,.28);background:#171126;box-shadow:0 18px 45px #0009;transition:transform .35s}
+.showcaseSide:hover{transform:translateY(-7px) rotate(0deg);z-index:3}
+.showcaseSideOne{right:0;top:105px;width:35%;height:190px;transform:rotate(4deg)}
+.showcaseSideTwo{right:4%;bottom:48px;width:39%;height:180px;transform:rotate(3deg)}
+.showcaseNote{position:absolute;left:0;bottom:35px;width:138px;height:138px;border-radius:50%;background:#171126;border:1px solid rgba(146,123,201,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;z-index:2;box-shadow:0 14px 40px #0007}
+.showcaseNote img{width:48px;height:48px;object-fit:contain}
+.showcaseNote span{color:#b4a3d8;font-size:7px;line-height:1.6;font-weight:800;letter-spacing:.16em;text-align:center}
+.showcaseIndex{position:absolute;right:3%;bottom:5px;color:#8c82a3;font-size:8px;font-weight:800;letter-spacing:.22em}
+.showcaseIndex i{color:#6788bd;font-style:normal;padding:0 5px}
+.sectionTop{position:relative}
+.sectionTop>div:first-child:after{content:"";display:block;width:42px;height:2px;margin-top:20px;background:linear-gradient(90deg,#927bc9,#587db8)}
+.services{background:linear-gradient(110deg,rgba(40,27,63,.2),transparent 65%)}
+.service{position:relative;transition:background .25s,padding .25s}
+.service:hover{background:rgba(146,123,201,.045);padding-left:16px}
+.workSection{background:linear-gradient(180deg,#100d1b,#0c0915 100%)}
+.work{box-shadow:0 12px 32px rgba(0,0,0,.18);transition:transform .3s,border-color .3s,box-shadow .3s}
+.work:hover{transform:translateY(-6px);border-color:rgba(146,123,201,.55);box-shadow:0 20px 48px rgba(0,0,0,.34)}
+.work:nth-child(3n){border-color:rgba(88,125,184,.25)}
+.videoCard{box-shadow:0 12px 32px rgba(0,0,0,.16)}
+.videoPoster:after{content:"";position:absolute;inset:0;border:1px solid rgba(190,174,224,.12);pointer-events:none}
+.aboutVisual{background:radial-gradient(ellipse at 50% 40%,#251b3b 0,#100d1b 68%)}
+.aboutVisual:before{width:270px;height:270px;border:1px solid rgba(146,123,201,.32);box-shadow:0 0 0 18px rgba(146,123,201,.035),0 0 0 38px rgba(146,123,201,.025)}
+.contactSection{background:linear-gradient(120deg,#171126 0%,#0d0a16 72%)}
+.email{border-bottom:1px solid rgba(146,123,201,.35);padding-bottom:5px}
+@media(max-width:760px){
+ .heroGrid{grid-template-columns:minmax(0,1fr);gap:20px}
+ .heroShowcase{min-height:420px;max-width:520px}
+ .showcaseFeature{top:38px;left:9%;width:68%;height:290px}
+ .showcaseSideOne{top:84px;height:145px}
+ .showcaseSideTwo{bottom:38px;height:138px}
+ .showcaseNote{width:108px;height:108px;bottom:28px}
+ .showcaseNote img{width:38px;height:38px}
+ .showcaseIndex{font-size:7px;bottom:2px}
+ .showcaseTop{font-size:7px}
+}
+@media(max-width:520px){
+ .heroShowcase{min-height:360px}
+ .showcaseFeature{height:245px}
+ .showcaseSideOne{height:120px}
+ .showcaseSideTwo{height:116px}
+ .showcaseNote{width:92px;height:92px;bottom:24px}
+ .showcaseNote img{width:32px;height:32px}
+ .showcaseNote span{font-size:6px}
+ .service:hover{padding-left:8px}
+}
+
 </style>
 </head>
 <body><div class="topline"></div>
@@ -478,7 +535,21 @@ header{background:rgba(9,7,17,.97)!important}
 <main>
 <section class="hero" id="home"><div class="wrap heroGrid">
 <div><div class="kicker">Independent creative studio · Philippines & worldwide</div><h1>Make it<br><em>mean something.</em></h1><p class="heroText">Distinctive design. Thoughtful editing. A clear visual voice for ideas worth remembering. MONRHIA brings still and moving images together with intention.</p><div class="heroActions"><a class="button primary" href="#portfolio">Explore selected work ↗</a><a class="button ghost" href="#contact">Start a conversation</a></div><div class="heroFoot">Graphic design&nbsp;&nbsp; / &nbsp;&nbsp;Video editing&nbsp;&nbsp; / &nbsp;&nbsp;Visual storytelling</div></div>
-<div class="heroBrandVisual"><img src="assets/monrhia-mark.svg" alt="MONRHIA original crowned crescent and intertwined MR logo" loading="eager"></div>
+<div class="heroShowcase" aria-label="Selected MONRHIA design work">
+  <div class="showcaseTop"><span>THE CREATIVE ARCHIVE</span><span>VOL. 01 — 2026</span></div>
+  <a class="showcaseFeature" href="project-01.html" aria-label="View Into the Unknown project">
+    <img src="https://drive.google.com/thumbnail?id=1uq88ZLYNWlvrucV8SkJBdOJyRWDCCXtF&sz=w1200" alt="Into the Unknown graphic design project" loading="eager">
+    <span class="showcaseTag">01 / SELECTED DESIGN</span>
+  </a>
+  <a class="showcaseSide showcaseSideOne" href="project-02.html" aria-label="View A Moment in Time project">
+    <img src="https://drive.google.com/thumbnail?id=1CtwNFOWrM-BJUwy-SpckRSX58-g1qZu-&sz=w800" alt="A Moment in Time graphic design project" loading="eager">
+  </a>
+  <a class="showcaseSide showcaseSideTwo" href="project-05.html" aria-label="View Bayani Barbers project">
+    <img src="https://drive.google.com/thumbnail?id=1Ww7oyho4t0AyWg7R8gGCecRVhIM8QGsu&sz=w800" alt="Bayani Barbers branding project" loading="eager">
+  </a>
+  <div class="showcaseNote"><img src="assets/monrhia-mark.svg" alt="" loading="lazy"><span>IDEAS, MADE<br>INTO FORM.</span></div>
+  <div class="showcaseIndex">DESIGN <i>×</i> MOTION <i>×</i> STORY</div>
+</div>
  </div></section>
 <div class="marquee"><div class="wrap marqueeInner"><span>Thoughtful by design</span><span>✳</span><span>Made to move</span><span>✳</span><span>Built around your story</span><span>✳</span><span>MONRHIA Creative Studio</span></div></div>
 <section id="services"><div class="wrap"><div class="sectionTop"><div><div class="sectionIndex">01 / WHAT WE DO</div><h2>Creative, in<br>two dimensions.</h2></div><p>From the first impression to the final frame, every piece of work should have a reason to exist—and a point of view worth noticing.</p></div>
