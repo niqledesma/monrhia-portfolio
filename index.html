@@ -570,6 +570,20 @@ header{background:rgba(9,7,17,.97)!important}
  .videoCard{aspect-ratio:4/5}
 }
 
+
+/* Final hero-logo placement: clear, visible, and unobstructed in the upper-right column. */
+.heroGrid{grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);align-items:center}
+.heroBrandVisual{display:flex!important;align-items:center;justify-content:center;width:100%;min-height:0;height:auto;aspect-ratio:auto;position:relative;overflow:visible;background:transparent;isolation:auto}
+.heroBrandVisual:before{content:none!important;display:none!important}
+.heroBrandVisual img{display:block!important;position:relative;width:clamp(280px,36vw,440px)!important;max-width:100%;height:auto;aspect-ratio:1;object-fit:contain;border:0;border-radius:0;filter:none;margin:0;opacity:1;visibility:visible}
+@media(max-width:980px){
+ .heroBrandVisual img{width:min(100%,360px)!important}
+}
+@media(max-width:760px){
+ .heroGrid{grid-template-columns:minmax(0,1fr);gap:20px}
+ .heroBrandVisual{width:100%;min-height:0;margin:0 auto;padding:4px 0}
+ .heroBrandVisual img{width:min(78vw,320px)!important}
+}
 </style>
 </head>
 <body><div class="topline"></div>
