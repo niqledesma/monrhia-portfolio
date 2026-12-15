@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://niqledesma.github.io/monrhia-portfolio-portfolio/sitemap.xml
