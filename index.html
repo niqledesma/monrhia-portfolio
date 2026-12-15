@@ -524,6 +524,37 @@ header{background:rgba(9,7,17,.97)!important}
  .service:hover{padding-left:8px}
 }
 
+
+/* Balanced hero showcase: graphic design and video editing share equal space. */
+.heroDualShowcase{min-height:0;max-width:620px;padding:42px 0 30px}
+.heroDualShowcase .showcaseTop{top:0;left:0;right:0}
+.heroDisciplineGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;height:410px}
+.heroDiscipline{position:relative;display:block;min-width:0;overflow:hidden;background:#171126;border:1px solid rgba(190,174,224,.28);box-shadow:0 20px 55px #0007;isolation:isolate;transition:transform .3s,border-color .3s}
+.heroDiscipline:hover{transform:translateY(-6px);border-color:#927bc9}
+.heroDiscipline>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.heroDiscipline:hover>img{transform:scale(1.045)}
+.disciplineShade{position:absolute;inset:0;background:linear-gradient(180deg,#09071108 28%,#090711e8 100%)}
+.disciplineLabel{position:absolute;left:17px;right:12px;bottom:18px;display:flex;flex-direction:column;align-items:flex-start}
+.disciplineLabel small{color:#b7a5dd;font-size:7px;font-weight:800;letter-spacing:.16em}
+.disciplineLabel strong{margin:8px 0 10px;color:#fff;font:500 clamp(23px,2.6vw,34px)/1.05 var(--serif);letter-spacing:-.035em}
+.disciplineLabel em{color:#c5c5e7;font-size:8px;font-style:normal;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.disciplinePlay{position:absolute;top:28%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border:1px solid #ffffffb5;border-radius:50%;display:grid;place-items:center;color:#fff;background:#100d1880;font-size:13px;padding-left:3px}
+.heroDualShowcase .showcaseIndex{bottom:0;right:0}
+@media(max-width:760px){
+ .heroDualShowcase{min-height:0;max-width:560px;padding-top:38px}
+ .heroDisciplineGrid{height:350px;gap:11px}
+ .disciplineLabel{left:13px;bottom:14px}
+ .disciplineLabel strong{font-size:clamp(22px,5vw,30px)}
+}
+@media(max-width:520px){
+ .heroDisciplineGrid{height:300px;gap:9px}
+ .disciplineLabel{left:10px;right:8px}
+ .disciplineLabel small{font-size:6px;letter-spacing:.1em}
+ .disciplineLabel strong{font-size:22px}
+ .disciplineLabel em{font-size:7px}
+ .disciplinePlay{width:40px;height:40px;top:27%}
+}
+
 </style>
 </head>
 <body><div class="topline"></div>
@@ -535,19 +566,21 @@ header{background:rgba(9,7,17,.97)!important}
 <main>
 <section class="hero" id="home"><div class="wrap heroGrid">
 <div><div class="kicker">Independent creative studio · Philippines & worldwide</div><h1>Make it<br><em>mean something.</em></h1><p class="heroText">Distinctive design. Thoughtful editing. A clear visual voice for ideas worth remembering. MONRHIA brings still and moving images together with intention.</p><div class="heroActions"><a class="button primary" href="#portfolio">Explore selected work ↗</a><a class="button ghost" href="#contact">Start a conversation</a></div><div class="heroFoot">Graphic design&nbsp;&nbsp; / &nbsp;&nbsp;Video editing&nbsp;&nbsp; / &nbsp;&nbsp;Visual storytelling</div></div>
-<div class="heroShowcase" aria-label="Selected MONRHIA design work">
+<div class="heroShowcase heroDualShowcase" aria-label="Selected graphic design and video editing work">
   <div class="showcaseTop"><span>THE CREATIVE ARCHIVE</span><span>VOL. 01 — 2026</span></div>
-  <a class="showcaseFeature" href="project-01.html" aria-label="View Into the Unknown project">
-    <img src="https://drive.google.com/thumbnail?id=1uq88ZLYNWlvrucV8SkJBdOJyRWDCCXtF&sz=w1200" alt="Into the Unknown graphic design project" loading="eager">
-    <span class="showcaseTag">01 / SELECTED DESIGN</span>
-  </a>
-  <a class="showcaseSide showcaseSideOne" href="project-02.html" aria-label="View A Moment in Time project">
-    <img src="https://drive.google.com/thumbnail?id=1CtwNFOWrM-BJUwy-SpckRSX58-g1qZu-&sz=w800" alt="A Moment in Time graphic design project" loading="eager">
-  </a>
-  <a class="showcaseSide showcaseSideTwo" href="project-05.html" aria-label="View Bayani Barbers project">
-    <img src="https://drive.google.com/thumbnail?id=1Ww7oyho4t0AyWg7R8gGCecRVhIM8QGsu&sz=w800" alt="Bayani Barbers branding project" loading="eager">
-  </a>
-  <div class="showcaseNote"><img src="assets/monrhia-mark.svg" alt="" loading="lazy"><span>IDEAS, MADE<br>INTO FORM.</span></div>
+  <div class="heroDisciplineGrid">
+    <a class="heroDiscipline designDiscipline" href="project-01.html" aria-label="Explore graphic design work">
+      <img src="https://drive.google.com/thumbnail?id=1uq88ZLYNWlvrucV8SkJBdOJyRWDCCXtF&sz=w1200" alt="Into the Unknown graphic design project" loading="eager">
+      <span class="disciplineShade"></span>
+      <span class="disciplineLabel"><small>01 / THE STILL</small><strong>Graphic<br>Design</strong><em>Explore projects ↗</em></span>
+    </a>
+    <a class="heroDiscipline videoDiscipline" href="https://drive.google.com/file/d/14lNGYLmcbb9444COfoec2PqbfBEGFfFC/view" target="_blank" rel="noopener" aria-label="Watch video editing sample">
+      <img src="https://drive.google.com/thumbnail?id=14lNGYLmcbb9444COfoec2PqbfBEGFfFC&sz=w1000" alt="MONRHIA video editing sample" loading="eager">
+      <span class="disciplineShade"></span>
+      <span class="disciplinePlay" aria-hidden="true">▶</span>
+      <span class="disciplineLabel"><small>02 / THE MOVING IMAGE</small><strong>Video<br>Editing</strong><em>Watch a sample ↗</em></span>
+    </a>
+  </div>
   <div class="showcaseIndex">DESIGN <i>×</i> MOTION <i>×</i> STORY</div>
 </div>
  </div></section>
