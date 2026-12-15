@@ -1,9 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
-<title id="title">MONRHIA — crowned MR monogram</title>
-<desc id="desc">A minimal crowned MR monogram in deep muted violet, without a moon or decorative effects.</desc>
-<g fill="none" stroke="#927bc9" stroke-linecap="round" stroke-linejoin="round">
-<path d="M151 92l18-24 27 22 25-35 25 35 27-22 18 24-8 18H159Z" stroke-width="5"/>
-<path d="M163 124h118" stroke-width="4"/>
-<path d="M105 302V157l91 106 91-106v145M287 157h22c35 0 55 19 55 47s-20 47-55 47h-22l77 51" stroke-width="12"/>
+<title id="title">MONRHIA — crowned crescent MR monogram</title>
+<desc id="desc">A crowned, intertwined MR monogram framed by a crescent-shaped C, with a deep blue-to-purple gradient.</desc>
+<defs>
+  <linearGradient id="monrhia-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#354fbd"/>
+    <stop offset="52%" stop-color="#6250bd"/>
+    <stop offset="100%" stop-color="#a17bd8"/>
+  </linearGradient>
+</defs>
+<g fill="none" stroke="url(#monrhia-gradient)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M119 83C63 127 44 194 61 256c14 51 52 88 105 103" stroke-width="7"/>
+  <path d="M167 95l18-25 26 22 25-36 25 36 26-22 18 25-9 22H176Z" stroke-width="4"/>
+  <path d="M179 132h113" stroke-width="4"/>
+  <path d="M120 304V160l84 94 81-94v144M285 160h28c31 0 49 17 49 42s-18 43-49 43h-28l78 59" stroke-width="11"/>
 </g>
 </svg>
